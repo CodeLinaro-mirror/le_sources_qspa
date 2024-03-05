@@ -1,0 +1,10 @@
+prefix=@prefix@
+exec_prefix=@exec_prefix@
+libdir=@libdir@
+includedir=@includedir@
+
+Name: libqspaclient
+Description: libqspaclient library
+Version: @VERSION@
+Libs: -L${libdir} -lqspaclient
+Cflags: -I${includedir}/qspa
