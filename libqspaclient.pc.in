@@ -6,5 +6,5 @@ includedir=@includedir@
 Name: libqspaclient
 Description: libqspaclient library
 Version: @VERSION@
-Libs: -L${libdir} -lqspaclient
+Libs: -L${libdir} -lqspa
 Cflags: -I${includedir}/qspa

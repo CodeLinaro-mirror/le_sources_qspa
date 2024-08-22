@@ -17,7 +17,7 @@ libqspa_la_LDFLAGS    = -ldl
 libdsm_la_LDFLAGS = -shared -no-version @GLIB_LIBS@
 
 pkgconfigdir   = $(libdir)/pkgconfig
-pkgconfig_DATA = libqspa.pc
+pkgconfig_DATA = libqspaclient.pc
 EXTRA_DIST     = $(pkgconfig_DATA)
 
 # Export header
