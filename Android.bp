@@ -1,0 +1,18 @@
+cc_library {
+    name: "libqspa",
+    vendor: true,
+    srcs: [
+        "src/QspaClient.cpp",
+    ],
+    shared_libs: [
+        "libbase",
+        "liblog",
+        "libcutils",
+   ],
+}
+
+cc_library_headers {
+    name: "libqspa_headers",
+    vendor: true,
+    export_include_dirs: ["src"],
+}
